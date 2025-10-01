@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakikisha AI - Complete Identity Intelligence Platform</title>
+    <meta name="description" content="End-to-end AI solutions for modern businesses: Real-time identity verification, intelligent document processing, advanced fraud detection, and compliance automation. One platform, infinite possibilities.">
+    <meta name="keywords" content="AI solutions, eKYC, document processing, business intelligence, identity verification, artificial intelligence, machine learning, automation">
+    <meta name="author" content="Hakikisha AI">
+    <link rel="canonical" href="https://hakikisha-ai.com/">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Hakikisha AI - Complete Identity Intelligence Platform">
+    <meta property="og:description" content="End-to-end AI solutions for modern businesses: Real-time identity verification, intelligent document processing, advanced fraud detection, and compliance automation. One platform, infinite possibilities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://hakikisha-ai.com/">
+    <meta property="og:site_name" content="Hakikisha AI">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hakikisha AI - Complete Identity Intelligence Platform">
+    <meta name="twitter:description" content="End-to-end AI solutions for modern businesses: Real-time identity verification, intelligent document processing, advanced fraud detection, and compliance automation. One platform, infinite possibilities.">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Hakikisha AI",
+      "url": "https://hakikisha-ai.com",
+      "description": "End-to-end AI solutions for modern businesses: Real-time identity verification, intelligent document processing, advanced fraud detection, and compliance automation. One platform, infinite possibilities.",
+      "foundingDate": "2024",
+      "industry": "Artificial Intelligence",
+      "serviceArea": "Global",
+      "services": [
+        "eKYC Solutions",
+        "Document Processing",
+        "Business Intelligence",
+        "Identity Verification"
+      ]
+    }
+    </script>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'GA_MEASUREMENT_ID');
+    </script>
+    
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html" style="text-decoration: none; color: inherit;"><h2>Hakikisha<span class="accent">AI</span></h2></a>
+            </div>
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="index.html" role="menuitem" aria-current="page">Home</a></li>
+                <li role="none"><a href="solutions.html" role="menuitem">Solutions</a></li>
+                <li role="none"><a href="about.html" role="menuitem">About</a></li>
+                <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Complete <span class="gradient-text">Identity Intelligence Platform</span></h1>
+                <p class="hero-subtitle">End-to-end AI solutions for modern businesses: Real-time identity verification, intelligent document processing, advanced fraud detection, and compliance automation. One platform, infinite possibilities.</p>
+                <div class="hero-buttons">
+                    <a href="solutions.html" class="btn-primary">Explore Solutions</a>
+                    <button onclick="openBookingModal()" class="btn-secondary">Book Appointment</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="ai-animation">
+                    <div class="neural-network"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <h2 class="section-title">Our AI Solutions</h2>
+            <div class="solutions-grid">
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="assets/images/product_bg4.png" alt="eKYC Solution Dashboard" loading="lazy">
+                        <div class="card-icon-overlay">
+                            <img src="assets/images/Healthcare_icon5.png" alt="Compliance Icon" class="solution-icon">
+                        </div>
+                    </div>
+                    <h3>eKYC Solution</h3>
+                    <p>AI-powered identity verification with real-time document authentication and biometric validation for financial institutions.</p>
+                    <ul class="features">
+                        <li>Real-time identity verification</li>
+                        <li>Biometric liveness detection</li>
+                        <li>Regulatory compliance automation</li>
+                    </ul>
+                    <a href="solutions.html" class="learn-more">Learn More →</a>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="assets/images/product_bg3.png" alt="Document Processing Interface" loading="lazy">
+                        <div class="card-icon-overlay">
+                            <img src="assets/images/product_icon2.png" alt="Search Icon" class="solution-icon">
+                        </div>
+                    </div>
+                    <h3>Intelligent Document Processing</h3>
+                    <p>AI/ML-powered document extraction with blockchain integrity for seamless workflow automation across industries.</p>
+                    <ul class="features">
+                        <li>Smart document classification</li>
+                        <li>Blockchain audit trails</li>
+                        <li>Workflow automation</li>
+                    </ul>
+                    <a href="solutions.html" class="learn-more">Learn More →</a>
+                </div>
+                
+                <div class="solution-card">
+                    <div class="card-image">
+                        <img src="assets/images/product_bg1.png" alt="Business Intelligence Analytics" loading="lazy">
+                        <div class="card-icon-overlay">
+                            <img src="assets/images/product_icon5.png" alt="Analytics Icon" class="solution-icon">
+                        </div>
+                    </div>
+                    <h3>Generative Business Intelligence</h3>
+                    <p>Conversational AI for natural language data queries with automated insights and predictive analytics.</p>
+                    <ul class="features">
+                        <li>Natural language queries</li>
+                        <li>Automated report generation</li>
+                        <li>Predictive analytics</li>
+                    </ul>
+                    <a href="solutions.html" class="learn-more">Learn More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>The Trusted AI Partner</h2>
+                    <p>Hakikisha AI embodies the Swahili principle of "Partner with Intelligence" - delivering AI that actually works with reliability, compliance, and intelligent automation that grows with your ambitions.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <h3>99.9%</h3>
+                            <p>Accuracy Rate</p>
+                        </div>
+                        <div class="stat">
+                            <h3>5+</h3>
+                            <p>Enterprise Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>24/7</h3>
+                            <p>24/7<br>Support</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="enterprise-badge">
+                        <img src="assets/images/Enterprise_icon2.png" alt="Enterprise Grade Solutions" class="enterprise-icon">
+                        <h4>Enterprise Grade</h4>
+                        <p>Trusted by leading organizations</p>
+                    </div>
+                    <div class="tech-stack">
+                        <div class="tech-item">AI/ML</div>
+                        <div class="tech-item">Blockchain</div>
+                        <div class="tech-item">NLP</div>
+                        <div class="tech-item">Computer Vision</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get Started Today</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Ready to Partner with Intelligence?</h3>
+                    <p>Transform your business with AI that actually works. Let's discuss how Hakikisha AI can deliver reliable, compliant, and intelligent automation that grows with your ambitions.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <strong>Email:</strong> hello@hakikisha-ai.com
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong> +254 790 658529
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" novalidate>
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required aria-describedby="name-error">
+                        <span class="error-message" id="name-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required aria-describedby="email-error">
+                        <span class="error-message" id="email-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="company" name="company" placeholder="Company">
+                    </div>
+                    <div class="form-group">
+                        <select id="solution" name="solution" required aria-describedby="solution-error">
+                            <option value="">Select Solution Interest</option>
+                            <option value="ekyc">eKYC Solution</option>
+                            <option value="idp">Document Processing</option>
+                            <option value="bi">Business Intelligence</option>
+                            <option value="custom">Custom Solution</option>
+                        </select>
+                        <span class="error-message" id="solution-error" role="alert"></span>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tell us about your requirements" rows="4" aria-describedby="message-help">
+                        </textarea>
+                        <span class="help-text" id="message-help">Optional: Describe your specific needs and requirements</span>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span class="btn-text">Send Message</span>
+                    </button>
+                    <div class="form-success" role="alert" aria-live="polite"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner" role="dialog" aria-labelledby="cookie-title" aria-describedby="cookie-description">
+        <div class="cookie-content">
+            <h3 id="cookie-title">Cookie Consent</h3>
+            <p id="cookie-description">We use cookies to enhance your experience and analyze website traffic. By clicking "Accept All", you consent to our use of cookies. You can manage your preferences or learn more in our <a href="privacy.html">Privacy Policy</a>.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn-primary">Accept All</button>
+                <button id="deny-cookies" class="btn-secondary">Deny</button>
+                <button id="manage-cookies" class="btn-text">Manage Preferences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Hakikisha<span class="accent">AI</span></h3>
+                    <p>Complete Identity Intelligence Platform</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Solutions</h4>
+                        <a href="solutions.html">eKYC</a>
+                        <a href="solutions.html">Document Processing</a>
+                        <a href="solutions.html">Business Intelligence</a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Company</h4>
+                        <a href="about.html">About Us</a>
+                        <a href="contact.html">Contact</a>
+                        <a href="privacy.html">Privacy Policy</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Hakikisha AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Book Your Consultation</h2>
+                <span class="close" onclick="closeBookingModal()">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="bookingName">Full Name *</label>
+                        <input type="text" id="bookingName" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingEmail">Email *</label>
+                        <input type="email" id="bookingEmail" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingCompany">Company</label>
+                        <input type="text" id="bookingCompany" name="company">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingPhone">Phone Number</label>
+                        <input type="tel" id="bookingPhone" name="phone">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingSolution">Solution Interest *</label>
+                        <select id="bookingSolution" name="solution" required>
+                            <option value="">Select a solution</option>
+                            <option value="eKYC">eKYC Identity Verification</option>
+                            <option value="document-processing">Document Processing</option>
+                            <option value="fraud-detection">Fraud Detection</option>
+                            <option value="compliance">Compliance Automation</option>
+                            <option value="platform">Complete Platform</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingDate">Preferred Date *</label>
+                        <input type="date" id="bookingDate" name="date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingTime">Preferred Time *</label>
+                        <select id="bookingTime" name="time" required>
+                            <option value="">Select time</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="bookingMessage">Additional Information</label>
+                        <textarea id="bookingMessage" name="message" rows="3" placeholder="Tell us about your specific needs or questions..."></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="button" onclick="closeBookingModal()" class="btn-secondary">Cancel</button>
+                        <button type="submit" class="btn-primary">Book Appointment</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/performance.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+</body>
+</html>

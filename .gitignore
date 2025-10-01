@@ -1,0 +1,14 @@
+# ignore node modules and build artifacts
+package-lock.json
+node_modules/
+dist/
+.env
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+coverage/
+*.bak
+*.swp
+*.swo
