@@ -68,33 +68,38 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
     <!-- AOS Animation Library -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Favicon and App Icons -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
 </head>
 <body>
     <!-- Skip to main content for accessibility -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <!-- Navigation -->
-    <nav class="nav">
+    <nav class="nav" role="navigation" aria-label="Main Navigation">
         <div class="nav-container">
             <div class="nav-content">
                 <!-- Logo -->
                 <div class="nav-logo">
-                    <h1 class="logo-text">Hakikisha AI</h1>
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                    <h2 class="logo-text">Hakikisha AI</h2></a>
                 </div>
-
-                <div class="nav-spacer">
-
-                </div>
+                <!-- <div class="nav-spacer">
+                </div> -->
 
                 <!-- Desktop Navigation -->
-                <div class="nav-desktop">
+                 <div class="nav-menu">
                     <a href="index.html" class="nav-link">Home</a>
                     <a href="solutions.html" class="nav-link">Solutions</a>
                     <a href="about.html" class="nav-link">About</a>
                     <a href="contact.html" class="nav-link">Contact</a>
-                    <button onClick="location.href='#contact'" class="btn btn-emerald btn-sm">Get Started</button>
+                    <button onClick="location.href='index.html#contact'" class="btn btn-emerald btn-sm">Get Started</button>
                 </div>
-
                 <!-- Mobile Menu Button -->
                 <button class="nav-mobile-btn" id="mobile-menu-btn">
                     <i data-lucide="menu" id="menu-icon"></i>
@@ -109,14 +114,14 @@
                     <a href="solutions.html" class="nav-mobile-link">Solutions</a>
                     <a href="about.html" class="nav-mobile-link">About</a>
                     <a href="contact.html" class="nav-mobile-link">Contact</a>
-                    <button class="btn btn-emerald btn-sm">Get Started</button>
+                    <button onClick="location.href='index.html'" class="btn btn-emerald btn-sm">Get Started</button>
                 </div>
             </div>
         </div>
     </nav>
 
     <!-- Main Content -->
-    <main id="main-content">
+<main id="main-content">
 
     <!-- Hero Section -->
     <section class="hero">
@@ -345,45 +350,49 @@
     <!-- Section 1 - Trusted AI Partner -->
 <section class="trusted-ai">
     <!-- Left Side -->
-    <div class="left-content slide-left">
-        <h2>The Trusted AI Partner</h2>
-        <p>
-        Hakikisha AI embodies the Swahili principle of "Partner with Intelligence" – delivering 
-        AI that actually works with reliability, compliance, and intelligent automation that 
-        grows with your ambitions.
-        </p>
+   <div class="about-content">
+        <div class="left-content slide-left">
+            <h2>The Trusted AI Partner</h2>
+            <p>
+            Hakikisha AI embodies the Swahili principle of "Partner with Intelligence" – delivering 
+            AI that actually works with reliability, compliance, and intelligent automation that 
+            grows with your ambitions.
+            </p>
 
-        <div class="stats">
-            <div class="stat">
-                <h3 id="accuracy">0%</h3>
-                <p>Accuracy Rate</p>
-            </div>
-            <div class="stat">
-                <h3 id="clients">0+</h3>
-                <p>Enterprise Clients</p>
-            </div>
-            <div class="stat">
-                <h3 id="support">0/7</h3>
-                <p>24/7 Support</p>
+            <div class="stats">
+                <div class="stat">
+                    <h3 id="accuracy">0%</h3>
+                    <p>Accuracy Rate</p>
+                </div>
+                <div class="stat">
+                    <h3 id="clients">0+</h3>
+                    <p>Enterprise Clients</p>
+                </div>
+                <div class="stat">
+                    <h3 id="support">0/7</h3>
+                    <p>24/7 Support</p>
+                </div>
             </div>
         </div>
-    </div>
 
-    <!-- Right Side -->
-    <div class="right-card slide-right">
-        <div class="card">
-        <div class="icon">📄🔍</div>
-        <h4>Enterprise Grade</h4>
-        <p>Trusted by leading organizations</p>
+        <!-- Right Side -->
+        <div class="right-card slide-right">
+          <div class="about-visual">
+            <div class="card">
+            <div class="icon">📄🔍</div>
+            <h4>Enterprise Grade</h4>
+            <p>Trusted by leading organizations</p>
 
-        <div class="labels">
-            <span class="label">AI/ML</span>
-            <span class="label">Blockchain</span>
-            <span class="label">NLP</span>
-            <span class="label">Computer Vision</span>
+            <div class="labels">
+                <span class="label">AI/ML</span>
+                <span class="label">Blockchain</span>
+                <span class="label">NLP</span>
+                <span class="label">Computer Vision</span>
+            </div>
+            </div>
+          </div>
         </div>
-        </div>
-    </div>
+   </div>
 </section>
 
  <!-- Section 2 - Get Started Today -->
@@ -472,37 +481,6 @@
                     </a>
                 </div>
             </div>
-            <!-- <div class="footer-links-container">
-                <div class="footer-section">
-                    <h3 class="footer-title" data-editable="true">Solutions</h3>
-                    <ul class="footer-links">
-                        <li><a href="#" data-editable="true">eKYC Solution</a></li>
-                        <li><a href="#" data-editable="true">Document Processing</a></li>
-                        <li><a href="#" data-editable="true">Business Intelligence</a></li>
-                        <li><a href="#" data-editable="true">Custom Solutions</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h3 class="footer-title" data-editable="true">Company</h3>
-                    <ul class="footer-links">
-                        <li><a href="#" data-editable="true">About Us</a></li>
-                        <li><a href="#" data-editable="true">Careers</a></li>
-                        <li><a href="#" data-editable="true">Blog</a></li>
-                        <li><a href="#" data-editable="true">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-section">
-                    <h3 class="footer-title" data-editable="true">Legal</h3>
-                    <ul class="footer-links">
-                        <li><a href="#" data-editable="true">Privacy Policy</a></li>
-                        <li><a href="#" data-editable="true">Terms of Service</a></li>
-                        <li><a href="#" data-editable="true">Cookie Policy</a></li>
-                        <li><a href="#" data-editable="true">GDPR</a></li>
-                    </ul>
-                </div>
-            </div> -->
         </div>
 
         <div class="footer-bottom">
@@ -585,25 +563,21 @@
         </div>
     </div>
 </div>
+ <!-- Scripts -->
+    <script src="assets/js/performance.js"></script>
+    <script src="assets/js/chatbot.js"></script>
+    <script src="assets/js/script.js"></script>
 <!-- Chatbot Widget -->
 <div id="chatbot-widget" class="chatbot-widget">
-    <!-- <div id="chatbot-toggle" class="chatbot-toggle">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 18C9.79 18 8 16.21 8 14C8 11.79 9.79 10 12 10C14.21 10 16 11.79 16 14C16 16.21 14.21 18 12 18Z" fill="currentColor"/>
-        </svg>
-    </div> -->
     <!-- Floating Bot -->
     <div class="bot-container">
-        <div id="chatbot-toggle"></div>
+        <div id="chatbot-toggle">
         <div class="floating-bot" id="floatingBot">
             <img src="./assets/images/bot.png" alt="Flying Bot" class="bot-image">
-            <!-- Floating sparkles -->
-            <!-- <div class="sparkle sparkle-1"></div>
-            <div class="sparkle sparkle-2"></div>
-            <div class="sparkle sparkle-3"></div> -->
         </div>
         </div>
     </div>
+
     <div id="chatbot-container" class="chatbot-container" style="display: none;">
         <div class="chatbot-header">
             <h3>Hakikisha AI Assistant</h3>
@@ -615,11 +589,7 @@
             <button id="chatbot-send">Send</button>
         </div>
     </div>
-</div>
-    <!-- Scripts -->
-    <script src="assets/js/performance.js"></script>
-    <script src="assets/js/chatbot.js"></script>
-    <script src="assets/js/script.js"></script>
+  </div>
     <script>
     const buttons = document.querySelectorAll(".card .btn");
     buttons.forEach((btn) => {
