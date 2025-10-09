@@ -5,9 +5,9 @@
     box-sizing: border-box;
 }
 
-/* html {
+html {
     scroll-behavior: smooth;
-    /* font-size: 16px; */
+}
 
 :root {
     /* Core colors */
@@ -185,87 +185,26 @@
     }
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        /* Dark mode colors */
-        --background: hsl(222, 47%, 5%);
-        --foreground: hsl(0, 0%, 98%);
-
-        /* Cards in dark mode */
-        --card: hsl(222, 47%, 8%);
-        --card-foreground: hsl(0, 0%, 98%);
-        --card-hover: hsl(222, 47%, 12%);
-
-        /* Navigation dark */
-        --popover: hsl(222, 47%, 8%);
-        --popover-foreground: hsl(0, 0%, 98%);
-
-        /* Primary adjustments for dark */
-        --primary: hsl(0, 0%, 98%);
-        --primary-foreground: hsl(222, 47%, 11%);
-        --primary-glow: hsl(160, 84%, 45%);
-
-        /* Emerald in dark mode */
-        --emerald: hsl(160, 84%, 45%);
-        --emerald-foreground: hsl(222, 47%, 5%);
-        --emerald-muted: hsl(160, 20%, 15%);
-
-        /* Secondary dark */
-        --secondary: hsl(217, 33%, 18%);
-        --secondary-foreground: hsl(0, 0%, 98%);
-
-        /* Muted dark tones */
-        --muted: hsl(217, 33%, 18%);
-        --muted-foreground: hsl(215, 20%, 65%);
-
-        /* Accent dark */
-        --accent: hsl(217, 33%, 18%);
-        --accent-foreground: hsl(0, 0%, 98%);
-
-        /* Status dark */
-        --destructive: hsl(0, 63%, 31%);
-        --destructive-foreground: hsl(0, 0%, 98%);
-        --success: hsl(160, 84%, 45%);
-        --success-foreground: hsl(222, 47%, 5%);
-
-        /* Borders and inputs dark */
-        --border: hsl(217, 33%, 18%);
-        --input: hsl(217, 33%, 18%);
-        --ring: hsl(160, 84%, 45%);
-
-        /* Dark gradients */
-        --gradient-primary: linear-gradient(135deg, hsl(222, 47%, 8%) 0%, hsl(222, 47%, 5%) 100%);
-        --gradient-emerald: linear-gradient(135deg, hsl(160, 84%, 45%) 0%, hsl(160, 100%, 30%) 100%);
-        --gradient-hero: linear-gradient(135deg, hsl(222, 47%, 8%) 0%, hsl(160, 84%, 20%) 100%);
-        --gradient-subtle: linear-gradient(135deg, hsl(222, 47%, 8%) 0%, hsl(160, 20%, 12%) 100%);
-
-        /* Dark shadows */
-        --shadow-elegant: 0 10px 25px -5px hsl(222, 47%, 5%, 0.4), 0 4px 6px -2px hsl(222, 47%, 5%, 0.2);
-        --shadow-glow: 0 0 0 1px hsl(160, 84%, 45%, 0.1), 0 10px 25px -5px hsl(160, 84%, 45%, 0.3);
-        --shadow-card: 0 1px 3px 0 hsl(222, 47%, 5%, 0.3), 0 1px 2px 0 hsl(222, 47%, 5%, 0.2);
-
-        --primary-color: #000000;
-        --text-primary: #000000;
-        --text-secondary: #333333;
-        --border: #000000;
-        
-    }
-}
 
 body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     background-color: var(--background);
     color: var(--foreground);
     line-height: 1.6;
-    scroll-behavior: smooth;
-    /* -webkit-font-smoothing: antialiased;
-    -moz-osx-font-smoothing: grayscale; */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
     line-height: 1.2;
+}
+
+/* Better image rendering */
+img {
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
 }
 
 /* Section - Trusted AI Partner */
@@ -328,10 +267,14 @@ h1, h2, h3, h4, h5, h6 {
   gap: 60px;
 }
 
+.stat {
+    text-align: center;
+}
+
 .stat h3 {
   font-size: 32px;
   font-weight: 700;
-  color: #00ff73;
+  color: var(--success-color);
 }
 
 .stat p {
@@ -1698,6 +1641,12 @@ h1, h2, h3, h4, h5, h6 {
     align-items: center;
 }
 
+@media (min-width: 1024px) {
+    .nav-container {
+        padding: 0 2rem;
+    }
+}
+
 .nav-logo h2 {
     font-weight: 700;
     color: var(--text-primary);
@@ -2182,21 +2131,17 @@ h1, h2, h3, h4, h5, h6 {
     gap: 2rem;
 }
 
-.stat {
-    text-align: center;
-}
-
-.stat h3 {
+/* .stat h3 {
     font-size: 2rem;
     font-weight: 700;
     color: var(--primary-color);
     margin-bottom: 0.5rem;
-}
+} */
 
-.stat p {
+/* .stat p {
     color: var(--text-secondary);
     font-weight: 500;
-}
+} */
 
 .about-visual {
     display: flex;

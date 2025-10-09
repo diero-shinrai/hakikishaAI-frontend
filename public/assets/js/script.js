@@ -492,14 +492,159 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 });
 // contact form expand/collapse
-document.getElementById('expandFormBtn').addEventListener('click', function() {
-    var expandable = document.getElementById('expandable-fields');
-    var expanded = expandable.style.display === 'block';
-    expandable.style.display = expanded ? 'none' : 'block';
-    this.textContent = expanded ? 'Show More Fields' : 'Show Fewer Fields';
-    this.setAttribute('aria-expanded', !expanded);
+// document.getElementById('expandFormBtn').addEventListener('click', function() {
+//     var expandable = document.getElementById('expandable-fields');
+//     var expanded = expandable.style.display === 'block';
+//     expandable.style.display = expanded ? 'none' : 'block';
+//     this.textContent = expanded ? 'Show More +' : 'Show Fewer Fields -';
+//     this.querySelector('i').setAttribute('data-lucide', expanded ? 'chevron-down' : 'chevron-up');
+//     this.setAttribute('aria-expanded', !expanded);
+// });
+
+// Cookie Consent Management (Index page only)
+document.addEventListener('DOMContentLoaded', () => {
+    const cookieBanner = document.getElementById('cookie-banner');
+    
+    // Only run cookie banner logic if on index page
+    if (cookieBanner) {
+        const acceptBtn = document.getElementById('accept-cookies');
+        const denyBtn = document.getElementById('deny-cookies');
+        const manageBtn = document.getElementById('manage-cookies');
+        
+        // Check if user has already made a choice
+        const cookieConsent = localStorage.getItem('cookieConsent');
+        
+        if (!cookieConsent) {
+            // Show banner after a short delay
+            setTimeout(() => {
+                cookieBanner.classList.add('show');
+            }, 1000);
+        }
+        
+        // Accept cookies
+        acceptBtn.addEventListener('click', () => {
+            recordConsent('accepted', 'explicit');
+            hideBanner();
+            enableAnalytics();
+        });
+        
+        // Deny cookies
+        denyBtn.addEventListener('click', () => {
+            recordConsent('denied', 'explicit');
+            hideBanner();
+            disableAnalytics();
+        });
+        
+        // Manage preferences (redirect to privacy policy)
+        manageBtn.addEventListener('click', () => {
+            window.location.href = 'privacy.html#cookies';
+        });
+        
+        function hideBanner() {
+            cookieBanner.classList.remove('show');
+            setTimeout(() => {
+                cookieBanner.style.display = 'none';
+            }, 300);
+        }
+        
+        // Auto-hide banner if user scrolls significantly (implied consent)
+        let scrollTimeout;
+        window.addEventListener('scroll', () => {
+            if (!cookieConsent && window.scrollY > 1000) {
+                clearTimeout(scrollTimeout);
+                scrollTimeout = setTimeout(() => {
+                    recordConsent('implied', 'scroll');
+                    hideBanner();
+                    enableAnalytics();
+                }, 2000);
+            }
+        });
+    }
+    
+    // Apply cookie preferences site-wide
+    const cookieConsent = localStorage.getItem('cookieConsent');
+    if (cookieConsent === 'accepted' || cookieConsent === 'implied') {
+        enableAnalytics();
+    } else if (cookieConsent === 'denied') {
+        disableAnalytics();
+    }
+    
+    function recordConsent(choice, method) {
+        const consentRecord = {
+            choice: choice,
+            method: method,
+            timestamp: new Date().toISOString(),
+            userAgent: navigator.userAgent,
+            url: window.location.href,
+            ip: null, // Will be filled by server
+            sessionId: getOrCreateSessionId()
+        };
+        
+        // Store locally for immediate use
+        localStorage.setItem('cookieConsent', choice);
+        localStorage.setItem('cookieConsentRecord', JSON.stringify(consentRecord));
+        
+        // Send to server for compliance logging
+        sendConsentToServer(consentRecord);
+    }
+    
+    function getOrCreateSessionId() {
+        let sessionId = sessionStorage.getItem('sessionId');
+        if (!sessionId) {
+            sessionId = 'sess_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+            sessionStorage.setItem('sessionId', sessionId);
+        }
+        return sessionId;
+    }
+    
+    function sendConsentToServer(consentRecord) {
+        // Production API endpoint
+        const apiEndpoint = 'https://g4drwzaymg.execute-api.us-east-1.amazonaws.com/prod/cookie-consent';
+            
+        // Send consent record to server for compliance storage
+        fetch(apiEndpoint, {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(consentRecord)
+        }).then(response => {
+            if (response.ok) {
+                console.log('Consent recorded successfully');
+            } else {
+                throw new Error('Server response not ok');
+            }
+        }).catch(error => {
+            console.log('Consent logging failed:', error);
+            // Store in localStorage as backup for later sync
+            const backupConsents = JSON.parse(localStorage.getItem('backupConsents') || '[]');
+            backupConsents.push(consentRecord);
+            localStorage.setItem('backupConsents', JSON.stringify(backupConsents));
+        });
+    }
+    
+    function enableAnalytics() {
+        // Enable analytics tracking
+        console.log('Analytics enabled');
+        // Add your analytics code here (Google Analytics, etc.)
+    }
+    
+    function disableAnalytics() {
+        // Disable analytics tracking
+        console.log('Analytics disabled');
+        // Remove analytics cookies and disable tracking
+    }
 });
 
+// Add loading state management
+window.addEventListener('load', () => {
+    document.body.classList.add('loaded');
+    
+    // Remove loading states from any elements
+    document.querySelectorAll('.loading').forEach(el => {
+        el.classList.remove('loading');
+    });
+});
 // // Contact Form Functions
 // function openContactModal() {
 //     const modal = document.getElementById('contactModal');
