@@ -2409,7 +2409,7 @@ img {
 .solution-detail.reverse > * {
     direction: ltr;
 }
-
+/* For middle card */
 .solution-details {
     display: grid;
     grid-template-columns: 1fr 1fr;
